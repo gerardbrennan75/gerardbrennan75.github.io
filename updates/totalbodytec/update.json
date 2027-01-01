@@ -1,8 +1,8 @@
 {
-  "version": "2027.01.01.0748",
+  "version": "2027.01.01.0820",
   "package": "https://gerardbrennan75.github.io/updates/totalbodytec/totalbodytec.zip",
   "url": "https://totalbodytec.ie/",
   "requires": "6.3",
   "requires_php": "7.4",
-  "released": "2027-01-01 07:48"
+  "released": "2027-01-01 08:20"
 }
